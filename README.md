@@ -14,6 +14,13 @@ Il programma consente di:
 <img width="1096" height="875" alt="PianoAmmortamento" src="https://github.com/user-attachments/assets/7c150732-8666-4352-a07e-9debe6621c5e" />
 
 
+## ▶️ Clicca sulla Miniatura per visualizzare il video su YouTube
+<a href="https://youtu.be/VgW_BRAU96o?si=t383Juh42-MDq1rn" target="_blank">
+<img src="https://raw.githubusercontent.com/AngoloInformatico/Csv_to_xlsx_Converter/refs/heads/main/CSV%20TO%20XLXS.png" alt="Miniatura video" width="400" height="300">
+</a>
+
+-
+
 ⚠️ **Nota**: questo repository non contiene i sorgenti. I file `.exe` sono stati compilati a partire dal progetto originale.
 
 ---
